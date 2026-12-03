@@ -1,7 +1,7 @@
 <div align="center">
 
-# $\text{Lee Min Woo}$
-## $\text{Sophomore @ ITM, SeoulTech}$
+## $\text{Lee Min Woo}$
+$\text{Sophomore @ ITM, SeoulTech}$
 
 <a href="https://youtu.be/glscfhJyZHo?si=DpmxWi-hr-Yd0nRL"><img src="assets/projector_tile.gif" width="115"/></a>
 <a href="https://youtu.be/AJluE9pTg6o?si=FVenURyYiiVRmwgW"><img src="assets/music_tile.gif" width="60"/></a>
